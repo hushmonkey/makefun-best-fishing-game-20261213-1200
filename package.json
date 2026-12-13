@@ -1,0 +1,13 @@
+{
+  "name": "hook-and-line",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hook & Line - A Fishing Tale",
+  "main": "main.mjs",
+  "scripts": {
+    "build": "node main.mjs",
+    "serve": "node serve.mjs"
+  },
+  "keywords": ["game", "fishing", "canvas"],
+  "license": "MIT"
+}
